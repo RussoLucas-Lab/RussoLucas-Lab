@@ -31,6 +31,8 @@ I like clear specs, clean architecture and documenting decisions, and I use AI t
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![OpenSpec](https://img.shields.io/badge/OpenSpec-000000?style=flat-square&logo=markdown&logoColor=white)
 
 ## Let's connect
 
